@@ -1,20 +1,19 @@
-# claude-skills
+# Claude skills
 
-[Claude Code](https://claude.com/claude-code) skills I build and use. Each one takes a job I care about, sets a high bar for it, and checks the result against that bar instead of trusting the first draft.
+**The standalone project is retired.** Its only skill, [Ship](https://github.com/cameronspears/claude-md/tree/main/ship), now lives with the instructions it uses in [claude-md](https://github.com/cameronspears/claude-md).
 
-| Skill | What it does |
-| --- | --- |
-| [**ship**](ship) | Takes one task from idea to live site on its own: builds it, proves it works, lands it with weft, watches the deploy, checks the live page, and rolls back if it breaks. |
+## Keep your own instructions
 
-## Install
+If you already have `~/.claude/skills/ship`, move that folder or link outside the skills folder first. Keep it as a backup. Install [Kempt](https://github.com/cameronspears/kempt#try-it), then run the following commands.
 
-```bash
-git clone https://github.com/cameronspears/claude-skills ~/claude-skills
-mkdir -p ~/.claude/skills && ln -s ~/claude-skills/ship ~/.claude/skills/ship
+```sh
+git clone https://github.com/cameronspears/claude-md.git
+cd claude-md
+./install.sh --ship-only
 ```
 
-Run `git pull` in `~/claude-skills` to update. The skill's README has its requirements and how to use it.
+Start a new Claude Code session. The installer leaves your `CLAUDE.md` alone. Keep the new checkout in place because the skill links to it.
 
-## License
+Existing links to [the last standalone copy](ship/SKILL.md) still work. Future updates go to claude-md.
 
-MIT. See [`LICENSE`](LICENSE).
+[MIT license](LICENSE)
